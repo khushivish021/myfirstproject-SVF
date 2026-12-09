@@ -53,21 +53,6 @@ It helps with:
 - Adding product functionality
 - Checking product information
 - Updating webpage content dynamically
-
-## Project File Structure
-
-The project contains the following files:
-
-```text
-myfirstproject-SVF/
-│
-├── index.html
-├── style.css
-├── script.js
-├── SVF output.png
-└── README.md
-```
-
 ### File Explanation
 
 **index.html**
@@ -85,21 +70,7 @@ This file contains the JavaScript code used to make the website interactive and 
 **SVF output.png**
 
 This image shows the output or screenshot of the SVF website.
-
-**README.md**
-
-This file contains the project description, features, technologies, and instructions for using the project.
-
-## How to Run the Project
-
-1. Download or clone this repository.
-2. Open the project folder.
-3. Locate the `index.html` file.
-4. Double-click `index.html` to open it in your web browser.
-
-You can also open the project in Visual Studio Code and use the Live Server extension to run the website.
-
-## Learning Outcomes
+## key learning
 
 Through this project, I learned:
 
@@ -109,20 +80,6 @@ Through this project, I learned:
 - How to connect HTML, CSS, and JavaScript files.
 - How to create a simple furniture website.
 - How to upload and manage a project on GitHub.
-
-## Future Improvements
-
-The project can be improved by adding:
-
-- A shopping cart
-- Product search functionality
-- Product categories
-- Product price filtering
-- Customer contact form
-- Online order functionality
-- Database connectivity
-- Mobile-friendly design improvements
-
 ## Conclusion
 
 The Shree Vishwakarma Furniture (SVF) project is a beginner-friendly web development project created to demonstrate the use of HTML, CSS, and JavaScript.
